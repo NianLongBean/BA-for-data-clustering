@@ -1,0 +1,45 @@
+2026-12-16 22:10:34,088 INFO: Comparison summary for iris.csv:
+Algorithm | Inertia (SSE) | Silhouette | Time (s)
+----------+---------------+------------+---------
+K-Means   | 140.968       | 0.458      | 0.168   
+2026-12-16 22:11:00,905 INFO: Comparison summary for wine.csv:
+Algorithm   | Inertia (SSE) | Silhouette | Time (s)
+------------+---------------+------------+---------
+K-Means     | 1277.928      | 0.285      | 0.325   
+Standard BA | 1344.122      | 0.280      | 8.044   
+2026-12-16 22:21:19,823 INFO: Comparison summary for iris.csv:
+Algorithm   | Inertia (SSE) | Silhouette | Time (s)
+------------+---------------+------------+---------
+K-Means     | 140.968       | 0.458      | 0.157   
+Standard BA | 150.287       | 0.460      | 3.265   
+2026-12-16 22:28:46,205 INFO: Comparison summary for iris.csv:
+Algorithm   | Inertia (SSE) | Silhouette | Time (s)
+------------+---------------+------------+---------
+K-Means     | 140.968       | 0.458      | 0.157   
+Standard BA | 150.287       | 0.460      | 3.265   
+2026-12-16 22:40:34,313 INFO: Comparison summary for iris.csv:
+Algorithm   | Inertia (SSE) | Silhouette | Time (s)
+------------+---------------+------------+---------
+K-Means     | 140.968       | 0.458      | 0.159   
+Standard BA | 150.287       | 0.460      | 3.441   
+2026-12-16 22:41:04,418 INFO: Comparison summary for iris.csv:
+Algorithm   | Inertia (SSE) | Silhouette | Time (s)
+------------+---------------+------------+---------
+K-Means     | 140.968       | 0.458      | 0.159   
+Standard BA | 150.287       | 0.460      | 3.441   
+2026-12-16 22:45:54,106 INFO: Comparison summary for wine.csv:
+Algorithm   | Inertia (SSE) | Silhouette | Time (s)
+------------+---------------+------------+---------
+K-Means     | 1277.928      | 0.285      | 0.333   
+Standard BA | 1344.122      | 0.280      | 8.009   
+2026-12-16 22:46:21,408 INFO: Comparison summary for wine.csv:
+Algorithm        | Inertia (SSE) | Silhouette | Time (s)
+-----------------+---------------+------------+---------
+K-Means          | 1277.928      | 0.285      | 0.333   
+Standard BA      | 1344.122      | 0.280      | 8.009   
+Hybrid BA-KMeans | 1277.928      | 0.285      | 8.017   
+2026-12-29 20:05:12,549 INFO: Comparison summary for iris.csv:
+Algorithm   | Inertia (SSE) | Silhouette | Time (s)
+------------+---------------+------------+---------
+K-Means     | 140.968       | 0.458      | 0.186   
+Standard BA | 150.287       | 0.460      | 3.465   
